@@ -2,6 +2,14 @@
 
 [English](./CHANGELOG.md) | 中文
 
+## 2.0.0 - 2026-10-07
+
+### 破坏性变更
+- 将 `sweety-image-art-direction` 迁移至[独立仓库](https://github.com/threerocks/sweety-image-art-direction)。插件不再包含该 Skill，用户需要单独安装。已有个人安装可以继续使用。
+
+### 文档
+- 在原 Skill 目录保留迁移说明，更新中英文索引。独立版本从 `1.0.0` 开始，保留原有规则与手动调用方式。
+
 ## 1.81.1 - 2026-09-30
 
 ### 修复

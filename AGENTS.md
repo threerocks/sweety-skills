@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Codex plugin bundle providing AI-powered content generation skills. Version: **1.81.1**.
+Codex plugin bundle providing AI-powered content generation skills. Version: **2.0.0**.
 
 ## Architecture
 

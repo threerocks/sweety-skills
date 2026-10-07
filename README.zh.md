@@ -807,7 +807,7 @@ Karpathy 风格英文技术写作指南，适用于 AI 技术随笔、年度回�
 
 #### sweety-image-art-direction
 
-独立、仅手动调用的图像美术指导，适用于人像、现实场景、实物、海报、信息图和手绘。[完整规则与专业输入模板](skills/sweety-image-art-direction/SKILL.md)集中在正文，不依赖外部配置、其他技能或额外脚本。内置克制审美的默认模板、人像五项原则与信息设计五项原则。从交付用途确定画面要求，为参考图分配用途，保留指定画风与主体特征；先组织完整形体与连续明暗，再处理材质。每轮修正核对目标改善和非目标变化，并检查文字、尺寸与透明背景；生成主视觉与最终文字排版分别完成。使用 `$sweety-image-art-direction` 调用。
+已迁移至独立仓库 [sweety-image-art-direction](https://github.com/threerocks/sweety-image-art-direction)。请单独安装；此插件不再包含该 Skill。名称、规则与 `$sweety-image-art-direction` 手动调用方式保持不变。详见[迁移说明](skills/sweety-image-art-direction/README.md)。
 
 #### sweety-image-reprocess
 

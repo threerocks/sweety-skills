@@ -2,6 +2,14 @@
 
 English | [中文](./CHANGELOG.zh.md)
 
+## 2.0.0 - 2026-10-07
+
+### Breaking Changes
+- Move `sweety-image-art-direction` to [its standalone repository](https://github.com/threerocks/sweety-image-art-direction). The plugin no longer bundles this skill; install it separately. Existing personal installations remain usable.
+
+### Documentation
+- Keep a migration note at the old skill directory and update both repository indexes. The standalone version starts at `1.0.0` with unchanged skill rules and explicit-only invocation.
+
 ## 1.81.1 - 2026-09-30
 
 ### Fixes
